@@ -1,0 +1,339 @@
+
+/* ==============================
+   GENERAL SETTINGS
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f6fc;
+    color: #17233b;
+    min-height: 100vh;
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+header {
+    background: #14213d;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #55d6be;
+}
+
+header p {
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+/* ==============================
+   HERO SECTION
+============================== */
+
+.hero {
+    text-align: center;
+    padding: 45px 20px 25px;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.hero h1 span {
+    color: #4263eb;
+}
+
+.hero p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+/* ==============================
+   MAIN CONTAINER
+============================== */
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* ==============================
+   NAVIGATION TABS
+============================== */
+
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0 30px;
+    flex-wrap: wrap;
+}
+
+.tab-btn {
+    border: none;
+    background: white;
+    color: #334155;
+    padding: 14px 25px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 3px 12px #0000000c;
+}
+
+.tab-btn.active {
+    background: #4263eb;
+    color: white;
+}
+
+/* ==============================
+   PANELS
+============================== */
+
+.panel {
+    display: none;
+}
+
+.panel.active {
+    display: block;
+}
+
+/* ==============================
+   CARDS
+============================== */
+
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 5px 25px #0000000c;
+    margin-bottom: 25px;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #64748b;
+    margin-bottom: 22px;
+    line-height: 1.6;
+}
+
+/* ==============================
+   STATUS MESSAGE
+============================== */
+
+.status {
+    background: #f1f5f9;
+    padding: 12px;
+    border-radius: 8px;
+    color: #475569;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.status.ready {
+    color: #15803d;
+    background: #dcfce7;
+}
+
+.status.error {
+    color: #b91c1c;
+    background: #fee2e2;
+}
+
+/* ==============================
+   CAMERA AREA
+============================== */
+
+.camera-area {
+    min-height: 260px;
+    background: #f1f5f9;
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    overflow: hidden;
+    gap: 10px;
+}
+
+.camera-area canvas {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.placeholder {
+    color: #64748b;
+    text-align: center;
+    padding: 25px;
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 22px 0;
+}
+
+.btn {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.primary {
+    background: #4263eb;
+    color: white;
+}
+
+.danger {
+    background: #ef4444;
+    color: white;
+}
+
+.secondary {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ==============================
+   PREDICTIONS
+============================== */
+
+.prediction-title {
+    margin: 25px 0 15px;
+    font-size: 17px;
+}
+
+.prediction {
+    margin-bottom: 15px;
+}
+
+.prediction-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.progress {
+    width: 100%;
+    height: 12px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: #4263eb;
+    border-radius: 20px;
+    transition: width 0.25s;
+}
+
+/* ==============================
+   AUDIO RECOGNITION
+============================== */
+
+.audio-visual {
+    min-height: 220px;
+    background: #eef2ff;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.audio-icon {
+    font-size: 65px;
+}
+
+.audio-visual p {
+    color: #64748b;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    background: #14213d;
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 600px) {
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .tab-btn {
+        width: 100%;
+    }
+
+}
